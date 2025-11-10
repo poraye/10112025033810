@@ -10,22 +10,15 @@ Este es un juego interactivo basado en la historia de amor entre Choco y Tete. E
 ## Reemplazar assets
 Los assets son placeholders simples (fondos grises con texto descriptivo). Reemplázalos con tus imágenes reales para personalizar:
 
-- `bg-litmatch.jpg`: Fondo de la app Litmatch (gris con "BG: litmatch").
-- `bg-parque.jpg`: Fondo de parque (gris con "BG: parque").
-- `bg-cafe.jpg`: Fondo de cafetería (gris con "BG: cafe").
-- `bg-final.jpg`: Fondo final romántico (gris con "BG: final").
-- `bg-game.jpg`: Nuevo - Fondo de sala virtual/juego (ej. Roblox; gris con "BG: game").
-- `bg-call.jpg`: Nuevo - Fondo de llamada/chat (ej. teléfono; gris con "BG: call").
+- `fondo.png`: Nuevo - Fondo de llamada/chat (ej. teléfono; gris con "BG: call").
 - `sprite-choco-idle.png`: Sprite de Choco (div con texto "Sprite Choco").
 - `sprite-tete-idle.png`: Sprite de Tete (div con texto "Sprite Tete").
-- `sprite-choco-happy.png`: Sprite feliz de Choco (no usado aún, pero preparado).
-- `sprite-tete-blush.png`: Sprite ruborizada de Tete (no usado aún, pero preparado).
-- `icon-heart.svg`: Ícono de corazón (no usado aún).
+
 - `necklace-saturn.png`: Imagen del collar Saturno (div con texto "Necklace Saturn").
 - `que-la-luna-sepa.mp3`: Canción de fondo. **Nota legal**: Esta es la canción "Que la luna sepa" de solamentedan. Respeta la licencia del artista. Si no tienes permiso, usa una pista instrumental libre o elimina el audio.
 
 Fuentes de assets:
-- Litmatch: App donde se conocieron (enlace oficial: [Litmatch](https://litmatch.com) - verifica disponibilidad).
+- Litmatch: App donde se conocieron (enlace oficial: no encontrada).
 - Canción: "Que la luna sepa" por solamentedan (busca en plataformas como YouTube o Spotify para créditos).
 
 ## Funcionalidades
