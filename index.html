@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Historia - Juego Interactivo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game">
+        <div id="bg"></div>
+        <div id="characters">
+            <img id="sprite-choco" class="sprite" alt="Sprite de Choco" src="">
+            <img id="sprite-tete" class="sprite" alt="Sprite de Tete" src="">
+        </div>
+        <div id="ui">
+            <h1 id="title">Nuestra historia</h1>
+            <div id="dialogue">
+                <div id="speaker"></div>
+                <p id="text" aria-live="polite"></p>
+            </div>
+            <div id="choices"></div>
+            <div id="controls">
+                <button id="nextBtn" hidden aria-label="Continuar diálogo">Continuar</button>
+                <button id="musicToggle" aria-label="Reproducir o pausar música (Que la luna sepa)">♫</button>
+            </div>
+        </div>
+        <audio id="bgMusic" loop preload="metadata" src="assets/que-la-luna-sepa.mp3"></audio>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
